@@ -1,5 +1,6 @@
 ## Hi there 👋
-
+## I am Ibrahim, a programmer with a plenty of amazing ideas!
+## My account reveals only a little
 <!--
 **Ibrahim-Cygnus/Ibrahim-Cygnus** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
